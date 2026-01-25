@@ -121,7 +121,7 @@ $ curl -s https://github-profile-trophy.vercel.app/?username=Risaro&theme=radica
 
 > *This track is my constant companion — coding, debugging, and surviving in my room to the rhythm of epic metal.*
 
-<iframe frameborder="0" allow="clipboard-write" style="border:none;width:614px;height:244px;" width="614" height="244" src="https://music.yandex.ru/iframe/album/30862048/track/103562799">Слушайте <a href="https://music.yandex.ru/album/30862048/track/103562799?utm_source=web&utm_medium=copy_link">Timelapse</a> — <a href="https://music.yandex.ru/artist/330057">Trym</a> на Яндекс Музыке</iframe>
+<iframe frameborder="0" allow="clipboard-write" style="border:none;width:614px;height:244px;" width="614" height="244" src="https://music.yandex.ru/iframe/album/30862048/track/103562799">Слушайте Timelapse — Trym на Яндекс Музыке</iframe>
 
 ## 📬 **Contact This Hikikomori**
 
