@@ -1,6 +1,6 @@
 # 🚀 **Risaro's Anime DevOps Terminal**
 
-> *Welcome to my digital den! Where code meets chaos, and infrastructure runs on sake and weed fumes.*
+> *Welcome to my digital den! Where code meets chaos, and infrastructure runs on sake and  fumes.*
 
 ## 🎯 **About Me**
 
@@ -32,7 +32,7 @@ risaro@anime-devops-room
 
 $ uptime
  12:34:56 up 4 years, 0 days, 0 users, load average: 99.99, 99.99, 99.99
- (4 years in my tiny room, drinking sake, smoking weed, coding non-stop)
+ (4 years in my tiny room, drinking sake, smoking , coding non-stop)
 
 $ echo "DevOps & Full-Stack Python Engineer | Otaku Edition"
 DevOps & Full-Stack Python Engineer | Otaku Edition
@@ -40,7 +40,6 @@ DevOps & Full-Stack Python Engineer | Otaku Edition
 
 ### 🌟 **My Life Stats**
 - 🍶 **Sake Level**: Expert (can debug while drunk)
-- 🌿 **Weed Tolerance**: High (ideas flow better)
 - 🎮 **Anime Watched**: 500+ series
 - 💻 **Code Lines Written**: Too many to count
 - 🏠 **Room Size**: 2x3 meters (never left)
@@ -61,7 +60,7 @@ DevOps & Full-Stack Python Engineer | Otaku Edition
   - Kubernetes (2 years production: deploy, monitoring, autoscaling, Helm)
   - Docker, HashiCorp Vault, RabbitMQ
   - AWS, S3, Linux, Bash, Cron
-  - *Bonus: Can orchestrate containers while high on weed*
+  - *Bonus: Can orchestrate containers while high on alchogol*
 
 - **Full-Stack Python**:
   - Python: FastAPI, Django, PostgreSQL, Redis, Celery
@@ -153,7 +152,7 @@ $ cat /skills/infrastructure_devops.txt
 - Kubernetes (2 years production: deploy, monitoring, autoscaling, Helm)
 - Docker, HashiCorp Vault, RabbitMQ
 - AWS, S3, Linux, Bash, Cron
-- Bonus: Can orchestrate containers while high on weed
+- Bonus: Can orchestrate containers while high on alchogol
 
 $ cat /skills/fullstack_python.txt
 - Python: FastAPI, Django, PostgreSQL, Redis, Celery
