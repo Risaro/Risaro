@@ -28,11 +28,11 @@ $ neofetch --ascii_distro evangelion
     Rei Ayanami
 
 $ whoami
-risaro@anime-devops-room
+risaro@devops-room
 
 $ uptime
- 12:34:56 up 4 years, 0 days, 0 users, load average: 99.99, 99.99, 99.99
- (4 years in my tiny room, drinking sake, smoking , coding non-stop)
+ 12:34:56 up 6 years, 12 days, 1 users, load average: 99.99, 99.99, 99.99
+ (6 years in my tiny room, drinking sake, smoking , coding non-stop)
 
 $ echo "DevOps & Full-Stack Python Engineer | Otaku Edition"
 DevOps & Full-Stack Python Engineer | Otaku Edition
