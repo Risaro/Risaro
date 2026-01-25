@@ -1,4 +1,4 @@
-# 🚀 **Risaro's Anime DevOps Terminal**
+# 🚀 **Risaro DevOps**
 
 > *Welcome to my digital den! Where code meets chaos, and infrastructure runs on sake and  fumes.*
 
