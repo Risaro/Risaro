@@ -22,7 +22,7 @@ I design, build, and operate cloud infrastructure from bare metal to production 
 | AI & GPU | CUDA, H100, vLLM, RunPod, SDXL, Wan 2.1, RAG, Qdrant, pgvector |
 | Observability | Prometheus, Grafana, Loki |
 | Security | Vault, TLS, mTLS, Network Isolation |
-| Development | Go, Python, Bash, JavaScript, FastAPI, Django |
+| Development | Go, Python, Bash, JavaScript, FastAPI, Django, React, Java, C#, Rust |
 | Systems | Linux, Virtualization, Systems Programming |
 
 ## Open Source
