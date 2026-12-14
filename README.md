@@ -3,7 +3,7 @@
 > **Свобода без ответственности становится хаосом.  
 > Ответственность без свободы становится рабством.**
 
-### Head of Cloud Infrastructure & Cloud Architect @ [UX.CLOUD](https://ux.cloud)
+### Head of Cloud Infrastructure & Cloud Architect 
 
 **Cloud Architecture · Infrastructure Leadership · Network Engineering · DevOps & SRE · AI Infrastructure · Open Source**
 
